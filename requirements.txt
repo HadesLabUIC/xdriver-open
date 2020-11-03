@@ -10,6 +10,4 @@ googletrans==2.4.0
 selenium==3.14.1
 automation==0.6.1
 beautifulsoup4==4.9.3
-hstspreload==2020.10.6
-mitmproxy==5.2
 python_dateutil==2.8.1
