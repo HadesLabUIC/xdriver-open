@@ -178,5 +178,10 @@ function check_mitm {
 	return 0
 }
 
+function get_xvfb {
+	sudo apt-get install xvfb
+}
+
 check_browsers
 check_mitm
+get_xvfb
