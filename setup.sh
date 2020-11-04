@@ -46,7 +46,7 @@ function install_chrome {
 }
 
 function install_firefox {
-	sudo apt-get install firefox
+	sudo apt-get install -y firefox
 	if [ $? -ne 0 ];
 	then
 		fail "Could not install Firefox"
@@ -72,7 +72,7 @@ function install_opera {
 	fi
 
 	sudo apt-get update # update to locate package
-	sudo apt install opera-stable
+	sudo apt install -y opera-stable
 	if [ $? -ne 0 ];
 	then
 		fail "Could not install Opera"
@@ -179,7 +179,8 @@ function check_mitm {
 }
 
 function get_xvfb {
-	sudo apt-get install xvfb
+	warn "Downloading xvfb"
+	sudo apt-get install -y xvfb
 }
 
 check_browsers
