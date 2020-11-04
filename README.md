@@ -27,12 +27,18 @@ This tool was implemented to ease and enhance interaction with websites, as well
     - Misc -- More auxiliary methods, e.g. collect all third-party scripts, get all account related forms etc.
 - **Internal proxy** -- Exposes functionality directly to the user, but is also used internally by XDriver
     - Simplify proxy chaining -- If both the internal and a custom proxy are enabled, it will automatically configure the setup as such: **_browser -> internal proxy -> custom proxy_**
-    - Redirection flow -- Given a domain, it will return its redirection flow from its HTTP towards the HTTPS endpoint, along with the HTTP request and response header
+    - Redirection flow -- Given a domain, it will return its redirection flow from its HTTP towards the HTTPS endpoint, along with the HTTP request/response headers
     - Strip media -- Returns dummy responses for media file requests to reduce load times
     - Force cookies -- Given a list of cookies for a given domain, ensure that only these will be sent out in subsequent requests to that domain, even if other cookies are in the cookie jar. This is useful to avoid persistent cookies in the browser that keep respawning even if we delete them
     - Spoof request headers -- Self explanatory
 - **Security policies evaluation** -- Evaluate a series of security mechanisms and return structured, parsable results on their deployment, detected misconfigurations, syntax errors etc. So far the following are supported: `HSTS, CSP, CORS, X-Content-Type-Options, X-XSS-Protection, X-Frame-Options, Expect-CT, Feature-Policy, Referrer-Policy`
 
+**Setup**
+-
 
-* `pip install -r requirements.txt`
-* `./setup.sh`
+* Clone the repo and `cd` into it
+* `$ pip install -r requirements.txt`
+* `$ ./setup.sh`
+* Download the webdrivers you need and place them under `./browsers/config/webdrivers`
+* Make sure the webdrivers' versions are compatible with the corresponding browser's version
+* Add mitmproxy's certificate (under `~/.mitmproxy`) in the browsers' trust stores
