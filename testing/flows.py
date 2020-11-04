@@ -8,7 +8,7 @@ from XDriver import XDriver
 
 if __name__ == "__main__":
 	XDriver.enable_internal_proxy()
-	XDriver.enable_browser_args(virtual = True)
+	# XDriver.enable_browser_args(virtual = True)
 	driver = XDriver.boot(chrome = True)
 
 	test_url = "reddit.com"
