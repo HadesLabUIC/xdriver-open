@@ -11,6 +11,7 @@ if __name__ == "__main__":
 		no_ssl_errors, disable_notifications, maximized, no_default_browser_check, disable_cache.
 		These have to be explicitly disabled. '''
 	XDriver.enable_browser_args(profile = "mycustomprofile", disable_cache = False)
+	# XDriver.enable_browser_args(virtual = True) # If you don't want to / cant't setup the graphical output
 	
 	''' Choose whatever browser you need
 		xd = XDriver.boot(firefox = True)
