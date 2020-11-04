@@ -17,15 +17,12 @@ if __name__ == "__main__":
 	'''
 	xd.crawl_init(target, bfs = True, depth = 2, follow = [Regexes.AUTH])
 
-	''' Crawl loop. If you don't need to know the URLs, you can simply do `while xd.crawl_next(): ...`
-	'''
+	# Crawl loop
 	while xd.crawl_next():
 		login_forms, signup_forms = xd.get_account_forms()
 		
-		if login_forms:
-			login_urls.append(url)
-		if signup_forms:
-			signup_urls.append(url)
+		if login_forms: login_urls.append(xd.current_url())
+		if signup_forms: signup_urls.append(xd.current_url())
 
 		if login_urls and signup_urls: break
 
