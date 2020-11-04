@@ -9,7 +9,6 @@ sys.path.extend([
     '/usr/lib/python3.5/lib-dynload',
     '/usr/local/lib/python3.5/dist-packages'])
 
-# from torrequest import TorRequest
 from mitmproxy.script import concurrent
 from mitmproxy import http
 from time import time

@@ -129,7 +129,6 @@ class FormElement():
 		elif etype == "file":
 			try:
 				self._driver.send_keys(self._web_element, FormElement._profile_pic())
-				# self._web_element.send_keys(FormElement._profile_pic())
 			except Exception as e:
 				pass
 				# Logger.spit("Exception when trying to fill out file input", caller_prefix = FormElement._caller_prefix)
@@ -169,7 +168,6 @@ class FormElement():
 		# again in potential retries of the form submission.
 		if fill_rule is None:
 			if allow_trans:
-				# Logger.spit("Nothing matched. Attempting to translate labels..", caller_prefix = FormElement._caller_prefix)
 				self._translate_labels()
 				fill_rule = self._decide_rule(allow_trans = False)
 			else:
@@ -189,18 +187,10 @@ class FormElement():
 
 	def _fill_text(self, etype = "text", inputLength = 12, override_rules = {}):
 		rule = self._decide_rule()
-		# print "="*20
-		# print "[RULE] %s" % rule
-		# print "Attr:"
-		# print self._str_tokenized
-		# print "Labels:"
-		# print self._labels
-		# print rule
-		# s = raw_input("Go")
-		if override_rules:
+		if override_rules and rule in override_rules:
 			# Use the caller's provided value instead (e.g. a specific username when logging in); If matches password, leave as is though
 			# However, if NO rule matched and we have overriding rules (only login in our case and generally the caller wants custom values), use the caller's "default" value
-			value = override_rules[rule] if rule in override_rules else override_rules["default"]
+			value = override_rules[rule]
 		elif rule is FormElement._DEFAULT_RULE:
 			value = self._rules[rule](min_chars = 8 if inputLength >= 8 else 1, max_chars = inputLength)
 		else:

@@ -121,9 +121,7 @@ class ProxyWrapper():
 		self._proxy_config["redirection_mode"]["enabled"] = False
 		self.dump_config()
 		return flow
-
-	''' TODO: Add "sticky" mode, where the registered headers will never be overwritten.
-	'''
+		
 	def spoof_headers(self, headers = {}, domain_headers = {}, reset = False, enabled = True):
 		self._proxy_config["spoofing_mode"]["enabled"] = True
 		if reset:
