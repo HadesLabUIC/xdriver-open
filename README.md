@@ -36,6 +36,7 @@ This tool was implemented to ease and enhance interaction with websites, as well
 **Setup**
 -
 
+Implemented and tested on Ubuntu 16.04 and 20.04. Should work on other debian-based systems as well.
 * Clone the repo and `cd` into it
 * `$ pip install -r requirements.txt`
 * `$ ./setup.sh`
