@@ -22,6 +22,9 @@ This tool was implemented to ease and enhance interaction with websites, as well
     - Crash recovery -- Transparently restores the browser instance in case of a crash and maintains state
     - Retry -- Retries an operation that was interrupted by an exception that was handled (e.g. a browser crash)
 - **Auxiliary functionality**
+    - Configurable crawler -- Simple built-in crawler with several options, such as crawl depth, BFS/DFS, list of regexes for URLs to (not) follow etc.
+    - Form filler -- Given a form element, it tries to assign labels to each input element and based on those assign a likely appropriate value using the [Faker](https://faker.readthedocs.io/en/master/) package
+    - Misc -- More aux methods, e.g. collect all third-party scripts, get all account related forms etc.
 - **Internal proxy**
 - **Security policies evaluation**
 
