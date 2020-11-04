@@ -15,7 +15,6 @@ from mitmproxy import http
 from time import time
 from urllib.parse import urlparse, quote
 
-from bs4 import BeautifulSoup
 import os
 import re
 import json
