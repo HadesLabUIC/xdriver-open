@@ -18,7 +18,7 @@ This tool was implemented to ease and enhance interaction with websites, as well
     - High-level abstractions for browser arguments -- E.g. supress SSL errors, disable notifications etc.
     - Virtual display -- Useful for systems without a physical monitor
 - **Robustness**
-    - Stale element handling -- Transparently tries to restore elements that became stale due to various reasons (e.g. redirections, crashes)
+    - Stale element handling -- Transparently tries to restore elements that became stale due to various reasons (e.g. redirections, crashes) [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/blob/master/testing/stale_elements.py)
     - Crash recovery -- Transparently restores the browser instance in case of a crash and maintains state
     - Retry -- Retries an operation that was interrupted by an exception that was handled (e.g. a browser crash)
 - **Auxiliary functionality**
