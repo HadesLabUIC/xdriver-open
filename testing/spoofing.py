@@ -8,8 +8,8 @@ import json
 from XDriver import XDriver
 
 if __name__ == "__main__":
-	XDriver.enable_internal_proxy()
-	XDriver.enable_proxy(port = 8080)
+	XDriver.enable_internal_proxy() # XDriver dedicated proxy
+	XDriver.enable_proxy(port = 8080) # Custom proxy you might want to enable
 	driver = XDriver.boot(chrome = True)
 
 	target = "http://instagram.com"
