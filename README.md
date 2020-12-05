@@ -5,9 +5,9 @@ XDriver was implemented as part of our project:
 
 **_The Cookie Hunter: Automated Black-box Auditing for Web Authentication and Authorization Flaws_, CCS '20**
 
-More information can be found [here](https://www.cs.uic.edu/~cookie-hijacker/).
+More information can be found [here](https://cookiehunter.ics.forth.gr/).
 
-If you use XDriver for your research please [cite](https://www.cs.uic.edu/~cookie-hijacker/data/bibtex.bib) our paper.
+If you use XDriver for your research please [cite](https://cookiehunter.ics.forth.gr/data/bibtex.bib) our paper.
 
 **Overview**
 -
@@ -32,6 +32,7 @@ This tool was implemented to ease and enhance interaction with websites, as well
     - Force cookies -- Given a list of cookies for a given domain, ensure that only these will be sent out in subsequent requests to that domain, even if other cookies are in the cookie jar. This is useful to avoid persistent cookies in the browser that keep respawning even if we delete them [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/tree/master/testing/force_cookies.py)
     - Spoof request headers -- Self explanatory [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/tree/master/testing/spoofing.py)
 - **Security policies evaluation** -- Evaluate a series of security mechanisms and return structured, parsable results on their deployment, detected misconfigurations, syntax errors etc. So far the following are supported: `HSTS, CSP, CORS, X-Content-Type-Options, X-XSS-Protection, X-Frame-Options, Expect-CT, Feature-Policy, Referrer-Policy` [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/tree/master/testing/sec.py)
+**Acks & disclaimer**: In this version of XDriver, most of the security mechanisms evaluation methods have been implemented by Alex Savvopoulos (besides CORS). They have not been fully tested and evaluated and should be considered experimental.
 
 **Setup**
 -
