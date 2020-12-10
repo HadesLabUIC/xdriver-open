@@ -12,7 +12,10 @@ If you use XDriver for your research please [cite](https://cookiehunter.ics.fort
 **Overview**
 -
 
-This tool was implemented to ease and enhance interaction with websites, as well as to provide a number of auxiliary mechanisms. Some of the main features are:
+**NOTE:**
+There is a [Python3 port](https://gitlab.com/kostasdrk/xdriver3-open/) of XDriver, which has not been as tested as this version. Use what you prefer and please report any bugs you come across.
+
+This tool was implemented to ease and enhance interaction with websites, as well as to provide a number of auxiliary mechanisms and a series of modules focused on security-related tasks.. Some of the main features are:
 - **Generic browser configuration** [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/tree/master/testing/browser_config.py)
     - Cross-browser support -- Chrome, Firefox, Opera
     - High-level abstractions for browser arguments -- E.g. supress SSL errors, disable notifications etc.
@@ -44,6 +47,3 @@ Implemented and tested on Ubuntu 16.04 and 20.04 with python2.7. Should work on 
 * Download the webdrivers you need and place them under `./browsers/config/webdrivers`
 * Make sure the webdrivers' versions are compatible with the corresponding browser's version
 * Run `./xutils/proxy/mitm/mitmdump` to create the `~/.mitmproxy` dir and add mitmproxy's certificate in the browsers' trust stores
-
-**NOTE:**
-There is a [python3 port](https://gitlab.com/kostasdrk/xdriver3-open/) of XDriver, which has not been as tested as this version. Use what you prefer and please report any bugs you come across.
