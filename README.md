@@ -12,7 +12,10 @@ If you use XDriver for your research please [cite](https://cookiehunter.ics.fort
 **Overview**
 -
 
-This tool was implemented to ease and enhance interaction with websites, as well as to provide a number of auxiliary mechanisms. Some of the main features are:
+**NOTE:**
+There is a [Python3 port](https://gitlab.com/kostasdrk/xdriver3-open/) of XDriver, which has not been as tested as this version. Use what you prefer and please report any bugs you come across.
+
+This tool was implemented to ease and enhance interaction with websites, as well as to provide a number of auxiliary mechanisms and a series of modules focused on security-related tasks.. Some of the main features are:
 - **Generic browser configuration** [(example)](https://gitlab.com/kostasdrk/xdriver-open/-/tree/master/testing/browser_config.py)
     - Cross-browser support -- Chrome, Firefox, Opera
     - High-level abstractions for browser arguments -- E.g. supress SSL errors, disable notifications etc.
